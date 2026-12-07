@@ -1,0 +1,46 @@
+# Microsoft Teams
+
+mode: existing · commercial
+
+Microsoft Teams es la herramienta de comunicación y colaboración de Microsoft 365: chat, reuniones, llamadas y archivos, integrada con Word, Excel, PowerPoint y Outlook. Está en el mercado desde 2017 y en producción, con cientos de millones de usuarios activos mensuales. Se vende como licencia por usuario dentro de los planes de Microsoft 365, con renovación anual por cuenta.
+
+## Para quién
+
+- **Comprador:** el área de IT de organizaciones que usan Microsoft 365. Contrata y despliega la herramienta; los empleados la reciben instalada.
+- **Usuarios:** los empleados de esas organizaciones. En reuniones hay dos roles:
+  - **Convocan y conducen:** en su mayoría Team Leads y mandos medios.
+  - **Participan:** el resto.
+- **Cuentas por tamaño:** 71% con menos de 100 licencias; 24% entre 100 y 1.000; 5% con más de 1.000 (estas concentran el 58% de las licencias totales).
+
+## Lo que sabemos
+
+Fuente de todos los datos: brief del caso (clase AFPM).
+
+**Modelo comercial**
+- Planes: Business Basic → Standard → Premium → Max (Max añade capacidades avanzadas de reuniones). Premium → Max cuesta USD 8 por usuario por mes. — brief del caso
+- Últimos 12 meses: 94% de las cuentas renovó, 2,4% subió de plan, 3,6% bajó de plan o no renovó. — brief del caso
+- Quienes bajaron o no renovaron citan, en orden: "pagamos por funciones que no usamos", "costo", "el equipo ya usa otras herramientas" (sin especificar). — brief del caso
+
+**Uso por módulo**
+- Reuniones es el módulo más usado: 82% de los usuarios activos participa en al menos una reunión por semana. Chat diario: 64%. Archivos: 31%. Llamadas 1:1: 22%. — brief del caso
+- El usuario promedio del "segmento corporativo" pasa 11,4 h semanales en reuniones de Teams. ⚠️ El brief no define "segmento corporativo" respecto a los tramos por tamaño de cuenta. — brief del caso
+- 41% de las reuniones tiene más de 8 participantes; 23% supera la hora. — brief del caso
+
+**Dentro de las reuniones**
+- Uso de funciones (% de reuniones): compartir pantalla 67%, chat 44%, reacciones 38%, grabación 21%, salas para grupos pequeños 9%, notas 8%, Whiteboard 5%. — brief del caso
+- En reuniones de más de 5 participantes, en el 29% se comparte en el chat un enlace externo (Google Docs, Notion, Miro, Mural, FigJam, Jira, dashboards, presentaciones). — brief del caso
+- Comentarios negativos post-reunión: audio/video 34%, demasiadas reuniones o demasiado largas 26%, colaboración durante la reunión 19%, notificaciones y ruido 12%, otros 9%. — brief del caso
+
+**Fuera de las reuniones**
+- 37% de las organizaciones tiene además Slack o Google Chat activo en al menos un equipo. — brief del caso
+- Los archivos viven en SharePoint; 46% de los tickets de soporte del módulo Archivos es "no encuentro el archivo". — brief del caso
+
+## Creencias no verificadas
+
+Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar.
+
+1. [product] [value] En las reuniones de más de 5 participantes se sale a herramientas externas (Miro, Notion, Google Docs…) porque Teams no permite colaborar en vivo como lo necesitan, y no por costumbre ni porque el contenido ya viva en esas herramientas.
+2. [product] [viability] Las cuentas no suben a Max porque IT (el comprador) no percibe el valor de las reuniones avanzadas: quienes lo sentirían son los Team Leads, que convocan las reuniones pero no deciden la compra.
+3. [product] [value] Los Team Leads y mandos medios sufren el costo de las reuniones improductivas lo suficiente como para cambiar cómo las preparan y conducen si tuvieran la herramienta para hacerlo.
+4. [product] [viability] La baja por "pagamos por funciones que no usamos" se concentra en cuentas de menos de 100 licencias que compraron un plan sobredimensionado.
+5. [product] [value] El 37% de organizaciones que también usa Slack o Google Chat lo hace por preferencia de los equipos, no por una carencia concreta de Teams.
