@@ -40,7 +40,9 @@ Fuente de todos los datos: brief del caso (clase AFPM).
 Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar.
 
 1. [product] [value] En las reuniones de más de 5 participantes se sale a herramientas externas (Miro, Notion, Google Docs…) porque Teams no permite colaborar en vivo como lo necesitan, y no por costumbre ni porque el contenido ya viva en esas herramientas.
-2. [product] [viability] Las cuentas no suben a Max porque IT (el comprador) no percibe el valor de las reuniones avanzadas: quienes lo sentirían son los Team Leads, que convocan las reuniones pero no deciden la compra.
-3. [product] [value] Los Team Leads y mandos medios sufren el costo de las reuniones improductivas lo suficiente como para cambiar cómo las preparan y conducen si tuvieran la herramienta para hacerlo.
-4. [product] [viability] La baja por "pagamos por funciones que no usamos" se concentra en cuentas de menos de 100 licencias que compraron un plan sobredimensionado.
-5. [product] [value] El 37% de organizaciones que también usa Slack o Google Chat lo hace por preferencia de los equipos, no por una carencia concreta de Teams.
+2. [opportunity: colaboracion-en-vivo-externa] [value] En cuentas de 100+ licencias, quienes conducen reuniones de más de 5 participantes pierden al menos 5 minutos por reunión en accesos y permisos de herramientas externas, al menos 1 de cada 5 asistentes no logra participar en la parte colaborativa, y hoy lo resuelven con algún rodeo (archivos por correo, rehacer el trabajo después).
+3. [product] [viability] Las cuentas no suben a Max porque IT (el comprador) no percibe el valor de las reuniones avanzadas: quienes lo sentirían son los Team Leads, que convocan las reuniones pero no deciden la compra.
+4. [opportunity: colaboracion-en-vivo-externa] [viability] En cuentas de 100+ licencias, TI aprobaría el incremento de USD 8 por usuario por mes de Max si con eso puede dar de baja herramientas de colaboración pagadas por las áreas (Miro, Mural, Notion) cuyo costo sea al menos la mitad del incremento.
+5. [product] [value] Los Team Leads y mandos medios sufren el costo de las reuniones improductivas lo suficiente como para cambiar cómo las preparan y conducen si tuvieran la herramienta para hacerlo.
+6. [product] [viability] La baja por "pagamos por funciones que no usamos" se concentra en cuentas de menos de 100 licencias que compraron un plan sobredimensionado.
+7. [product] [value] El 37% de organizaciones que también usa Slack o Google Chat lo hace por preferencia de los equipos, no por una carencia concreta de Teams.
