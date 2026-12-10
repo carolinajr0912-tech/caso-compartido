@@ -10,7 +10,7 @@ provenance: synthetic
 
 # Análisis de encuesta, lote 2: colaboración en vivo con externos
 
-> ⚠️ **Datos sintéticos.** Todas las filas traen `procedencia = synthetic`. Este análisis ensaya el método; **no es evidencia** y no confirma ni contradice creencias. Se lee junto al análisis del lote 1 (`2026-12-09-1831-colaboracion-en-vivo-externa.md`), al que replica en lo central.
+> ⚠️ **Datos sintéticos.** Todas las filas traen `procedencia = synthetic`. Este análisis ensaya el método; **no es evidencia** y no confirma ni contradice creencias.
 
 ## 0. Denominador y límites
 
@@ -25,7 +25,7 @@ provenance: synthetic
   - **R017 (consultora) y R033 (TI):** se cuentan en el análisis, quedan fuera del grupo de entrevistas.
 - **Q6:** la opción "3 a 5 min" sigue cayendo a ambos lados del umbral de 5 min. Se reporta piso (≥6 min) y techo (≥3 min).
 
-## 1. G3 — ¿Se concentra en reuniones con externos? Sí, como en el lote 1
+## 1. G3 — ¿Se concentra en reuniones con externos? Sí
 
 | Última reunión (con alguna herramienta) | Con externos (n=14) | Solo internas (n=17) |
 |---|---|---|
@@ -67,7 +67,7 @@ provenance: synthetic
 - **Internas:** pesa la costumbre, con 0–2 minutos perdidos.
 - **Con externos:** la salida la empujan el acceso o el ecosistema del otro lado.
 - **Sesgo de canal:** 12 de los 17 con herramienta externa vienen de LinkedIn. En Q9, LinkedIn tiene 8/13 en "mayoría/todas"; Teams, 1/22. **La diferencia habla de la muestra antes que del segmento.**
-- **R026 responde un "por qué" abierto del lote 1:** *"nunca logramos que entren al whiteboard, por eso nos pasamos a Miro hace un año"*. La costumbre de hoy puede nacer de una carencia de ayer.
+- **R026 sugiere de dónde viene la costumbre:** *"nunca logramos que entren al whiteboard, por eso nos pasamos a Miro hace un año"*. La costumbre de hoy puede nacer de una carencia de ayer.
 - **Decisión:** la creencia #1 tal como está escrita sigue débil; la parte de carencia se sostiene solo con externos.
 
 ## 4. Abierta Q11 — temas (21 codificables)
@@ -83,7 +83,7 @@ provenance: synthetic
 
 ## 5. Insights, por impacto
 
-1. **La fricción solo aparece con externos y casi toda viene de los artefactos de M365** (9 de 9 casos con ≥3 min; ~1 min en internas). Replica el lote 1. → Reformular el brief.
+1. **La fricción solo aparece con externos y casi toda viene de los artefactos de M365** (9 de 9 casos con ≥3 min; ~1 min en internas). → Reformular el brief.
 2. **Cuando Microsoft falla con invitados, se improvisa en Google y después hay retrabajo.** → Candidato a métrica de resultado: costo posterior a la reunión.
 3. **Las políticas entre empresas bloquean en ambos sentidos** (proxy y seguridad del cliente, link de Miro del cliente). → El problema es la colaboración entre tenants, no Teams contra Miro.
 4. **En reuniones internas, salir a otras herramientas es costumbre y no duele.** → Se reconfirma bajar la prioridad de la creencia #1 tal como está escrita.
