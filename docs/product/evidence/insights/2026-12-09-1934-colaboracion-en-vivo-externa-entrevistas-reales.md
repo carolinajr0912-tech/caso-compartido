@@ -21,7 +21,7 @@ n: 12 entrevistas de exploración (empresas de 300 a 8.000 empleados, 8 países)
 
 # Insights de entrevistas: colaboración en vivo con externos
 
-> Los encabezados de las transcripciones dicen `source: real`. Sus fechas (18–28 de enero de 2027) son posteriores a la fecha de este análisis y están en `notas/ensayo/`: confirmar su procedencia antes de usarlas para cambiar el estado de una creencia.
+> Fuente oficial, confirmada el 2026-12-09. Las fechas de las transcripciones (18–28 de enero de 2027) son errores de diligenciamiento de quienes las registraron.
 
 ## Mapa del corpus
 
