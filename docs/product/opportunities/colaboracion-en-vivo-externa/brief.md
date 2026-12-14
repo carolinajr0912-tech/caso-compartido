@@ -66,4 +66,4 @@ Las fechas son una propuesta; el brief del caso no da plazos.
 
 ## Ideas candidatas (sin evaluar)
 
-- Herramientas colaborativas integradas en la reunión (tal como llegó la oportunidad).
+- Herramientas colaborativas integradas en la reunión (tal como llegó la oportunidad). → `discarded` en [solutions.md](solutions.md) (2026-12-14): con externos la barrera es el acceso, no las funciones.
