@@ -1,38 +1,54 @@
+---
+source: synthetic, revisada con evidencia el 2026-12-10
+evidence:
+  - docs/product/evidence/insights/2026-12-09-1934-colaboracion-en-vivo-externa-entrevistas-reales.md (real; 6 de 12 con alguien fuera por su contexto físico)
+  - docs/product/evidence/surveys/synthetic/lote-2/respuestas_encuesta.csv (sintético; indirecto: R014, R033, R016)
+---
+
 # Jorge Castillo
 
-> "Yo voy a la reunión, digo lo mío y vuelvo a lo que de verdad tengo que entregar."
+> "Yo entro a la reunión desde el celular o desde la sala de la planta. Escucho, digo lo mío y que otro lo anote."
 
-- **Role:** Analista contable senior en una empresa manufacturera (unas 250 licencias). Participa en reuniones; casi nunca las convoca.
+- **Role:** Supervisor de planta en una empresa manufacturera (unas 1.200 licencias). Participa en las reuniones de seguimiento y en los talleres, pero casi nunca las convoca. Pasa la mayor parte del día fuera del escritorio.
 - **Type:** secondary
-- **Age range:** 45–55
-- **Location:** ciudad intermedia, trabajo mayoritariamente presencial
+- **Age range:** 40–55
+- **Location:** planta industrial en una ciudad intermedia, lejos de la sede
 - **Industry:** manufactura
 - **Technical literacy:** medium
 - **Experience level:** expert (en su oficio); novice en herramientas de colaboración
 
+> Los cambios de esta revisión: antes era un analista contable de escritorio que no sabía con qué cuenta iniciar sesión. La evidencia muestra que quien queda fuera de la parte colaborativa casi nunca lo hace por permisos. Queda fuera por **su contexto físico**: el celular, el trabajo en campo o una sala con un solo computador.
+
 ## Goals
 
-- Cerrar el mes contable a tiempo y sin errores; su desempeño se mide por eso, no por cómo participa en reuniones.
-- Proteger bloques de tiempo de concentración para conciliaciones y reportes.
-- Mantenerse vigente frente a colegas más jóvenes sin tener que aprender una herramienta nueva cada trimestre.
+- Que su conocimiento de la operación cuente en las decisiones sin tener que estar frente a un computador.
+- Perder el menor tiempo posible fuera de la operación.
+- Enterarse de lo que se decidió en un canal que sí revisa (WhatsApp, el celular, el papel).
+
+> Evidencia: "Ellos viven en WhatsApp" — Diego (real), sobre los receptores del resultado
 
 ## Frustrations
 
-- Lo invitan a reuniones de 12 personas en las que habla 3 minutos; calcula que pierde 5 horas por semana en reuniones donde "solo escucha".
-- Cuando en la reunión mandan un enlace a Google Docs o Miro, no sabe si tiene que iniciar sesión, con qué cuenta, ni dónde queda guardado; termina pidiendo que le manden el archivo por correo.
-- No encuentra los archivos que se compartieron en reuniones pasadas: no sabe si están en el chat, en SharePoint o en el correo, y pierde 20–30 minutos buscando un Excel.
-- Las notificaciones de Teams lo interrumpen en medio de conciliaciones; ya cometió un error de cifras por perder el hilo.
-- Le incomoda la cámara y las reacciones: siente que "lo evalúan" por participar visiblemente.
+- **Desde el celular no puede aportar.** Ve el tablero o el documento, pero no encuentra cómo agregar una nota, dibujar o votar.
+  > "siempre hay alguno que entra desde el celular y no puede dibujar" — R033 (sintético) · una clienta solo pudo entrar desde el celular y no encontró cómo agregar notas — Isabel (real)
+- **En la sala de la planta hay un solo computador para varios.** Una sola persona escribe y el resto dicta. Las ideas de su planta se pierden sin que quien conduce lo note.
+  > Paula (real): supervisores con un solo PC en la sala; la planta que más sabía quedó atrás.
+- **No sabe usar el Whiteboard ni los tableros.** En reuniones grandes no sabe dónde escribir.
+  > "q algunos no saben usar el whiteboard" — R014 (sintético) · "Con mas de 20 personas el whiteboard se vuelve inmanejable, nadie sabe donde escribir" — R039 (sintético)
+- **Termina dictando y quien conduce escribe por él.** Lo que no alcanza a decir lo manda al día siguiente, o se pierde.
+  > Entrevistas reales: el dictado como rodeo aparece en 8 de 12.
+- *Se mantiene sin evidencia directa:* le incomoda la cámara y se interrumpe con las notificaciones.
 
 ## Typical tasks
 
-- Asistir a reuniones de cierre mensual, comités de costos y revisiones con auditoría.
-- Compartir pantalla con un Excel para explicar cifras cuando se lo piden.
-- Responder dudas puntuales por chat a su jefe y al área de compras.
-- Descargar y subir reportes a carpetas compartidas.
+- Unirse a las reuniones de seguimiento y a los talleres de mejora desde el celular o desde la sala de la planta.
+- Responder por chat o por WhatsApp dudas puntuales sobre la operación.
+- Recibir el plan de acción o las tareas que le tocan después de la reunión.
 
 ## Device preferences
 
-- **Principal:** PC de escritorio con Windows en la oficina, dos monitores, Excel siempre abierto.
-- **Secundario:** celular para ver el chat, rara vez para unirse a reuniones.
-- **Plataformas:** Excel y Outlook como herramientas centrales; usa Teams porque viene instalado, no por elección.
+- **Principal:** celular Android, a menudo con poca señal.
+- **Secundario:** el PC compartido de la sala de la planta.
+- **Plataformas:** WhatsApp y el correo en el celular. Usa Teams porque se lo piden.
+
+> Evidencia de contraste: el vendedor de Gustavo actualiza una planilla de Google desde una planta de acopio "con una rayita de señal"; por eso no dejan Google (real).

@@ -5,12 +5,12 @@ opportunity: colaboracion-en-vivo-externa
 survey_design: docs/product/evidence/surveys/2026-12-08-1528-colaboracion-en-vivo-externa.md
 results: docs/product/evidence/surveys/synthetic/lote-2/respuestas_encuesta.csv
 n: 36 válidas (35 completas + 1 parcial) de 40
-provenance: synthetic
+updated: 2026-12-10 19:51 — reanalizado tratando los datos como reales
 ---
 
 # Análisis de encuesta, lote 2: colaboración en vivo con externos
 
-> ⚠️ **Datos sintéticos.** Todas las filas traen `procedencia = synthetic`. Este análisis ensaya el método; **no es evidencia** y no confirma ni contradice creencias.
+> **Datos tratados como reales** por decisión del equipo (2026-12-10), aunque el CSV trae `procedencia = synthetic`. Son evidencia, pero dentro de los límites de la sección 0: muestra chica y autoseleccionada, todo direccional.
 
 ## 0. Denominador y límites
 
@@ -23,6 +23,7 @@ provenance: synthetic
   - **R032:** con externos y sin herramientas; su abierta habla de conexión, no de colaboración.
   - **R038:** 2 o 3 personas no participaron, pero 0 minutos y ningún rodeo. Parece participación, no acceso.
   - **R017 (consultora) y R033 (TI):** se cuentan en el análisis, quedan fuera del grupo de entrevistas.
+- **Autoselección y canales:** el canal Teams sobrerrepresenta a quien está cómodo en Teams; LinkedIn trae usuarios intensivos de Miro y Notion. Las conclusiones no se generalizan al segmento sin más datos.
 - **Q6:** la opción "3 a 5 min" sigue cayendo a ambos lados del umbral de 5 min. Se reporta piso (≥6 min) y techo (≥3 min).
 
 ## 1. G3 — ¿Se concentra en reuniones con externos? Sí
@@ -38,7 +39,7 @@ provenance: synthetic
 - **Frecuencia (Q10, n=35):** 22 condujeron al menos una reunión con externos en el mes; 8 en la mayoría o todas.
 - **Se creía:** la investigación secundaria sugería concentración en reuniones con externos.
 - **Muestra:** en las internas el problema prácticamente no aparece.
-- **Decisión:** se mantiene el foco de la oportunidad en reuniones con externos.
+- **Decisión:** acotar la oportunidad a las reuniones con participantes de otras empresas.
 
 ## 2. G1 — Magnitud: lo que falla son los artefactos de Microsoft con invitados
 
@@ -68,7 +69,7 @@ provenance: synthetic
 - **Con externos:** la salida la empujan el acceso o el ecosistema del otro lado.
 - **Sesgo de canal:** 12 de los 17 con herramienta externa vienen de LinkedIn. En Q9, LinkedIn tiene 8/13 en "mayoría/todas"; Teams, 1/22. **La diferencia habla de la muestra antes que del segmento.**
 - **R026 sugiere de dónde viene la costumbre:** *"nunca logramos que entren al whiteboard, por eso nos pasamos a Miro hace un año"*. La costumbre de hoy puede nacer de una carencia de ayer.
-- **Decisión:** la creencia #1 tal como está escrita sigue débil; la parte de carencia se sostiene solo con externos.
+- **Decisión:** no competir con Miro en reuniones internas; la creencia #11 del overview queda debilitada y la parte de carencia se sostiene solo con externos.
 
 ## 4. Abierta Q11 — temas (21 codificables)
 
@@ -84,10 +85,10 @@ provenance: synthetic
 ## 5. Insights, por impacto
 
 1. **La fricción solo aparece con externos y casi toda viene de los artefactos de M365** (9 de 9 casos con ≥3 min; ~1 min en internas). → Reformular el brief.
-2. **Cuando Microsoft falla con invitados, se improvisa en Google y después hay retrabajo.** → Candidato a métrica de resultado: costo posterior a la reunión.
+2. **Cuando Microsoft falla con invitados, se improvisa en Google y después hay retrabajo.** → Candidato a métrica de resultado y señal para `resultado-al-formato-oficial` (R030: *"una hora perdida"*); la encuesta no midió los 30 minutos ni los incidentes de esa creencia.
 3. **Las políticas entre empresas bloquean en ambos sentidos** (proxy y seguridad del cliente, link de Miro del cliente). → El problema es la colaboración entre tenants, no Teams contra Miro.
-4. **En reuniones internas, salir a otras herramientas es costumbre y no duele.** → Se reconfirma bajar la prioridad de la creencia #1 tal como está escrita.
-5. **Señales débiles:** no se sabe qué funciones sirven con invitados; el Whiteboard no escala con +20 personas; pagar licencias de invitado en Miro (R026) toca la creencia #4.
+4. **En reuniones internas, salir a otras herramientas es costumbre y no duele.** → Debilita la creencia #11 del overview tal como está escrita.
+5. **Señales débiles:** no se sabe qué funciones sirven con invitados; el Whiteboard no escala con +20 personas; pagar licencias de invitado en Miro (R026) toca la creencia #1 [viability]; un solo participante entra desde el celular y no puede dibujar (R033).
 
 ### "Por qué" para entrevistas
 
@@ -95,6 +96,7 @@ provenance: synthetic
 - ¿Cuántas "costumbres" empezaron como una carencia, como la de R026?
 - ¿Quién paga las licencias de invitado de las herramientas externas, y cuánto?
 - ¿Por qué Google funciona como salida de emergencia y Loop no?
+- ¿Cuánto pesan el celular y las salas frente al acceso de invitados? La encuesta no lo preguntó.
 
 ## 6. Grupo para entrevistas
 
@@ -113,11 +115,20 @@ Aceptaron (R2 = Sí), dejaron contacto (R3) y no son TI ni consultores: 16. Cont
   - **R026** — se pasó a Miro por la carencia y ahora paga licencias de invitado.
   - **R036** — reglas del cliente.
 
-## 7. Contraste con las creencias del overview
+## 7. Triangulación con las entrevistas reales
 
-- **#2 [opportunity: colaboracion-en-vivo-externa] [value]:** con datos reales sería *weakened* — la magnitud se cumple solo con externos, y por los artefactos de M365, no por las herramientas externas.
-- **#1 [product] [value]:** con datos reales sería *weakened* — predomina la costumbre, salvo con externos; fuerte sesgo de canal.
-- **#4 [opportunity: colaboracion-en-vivo-externa] [viability]:** un solo indicio (licencias de invitado, R026); no alcanza.
-- **No se anota nada en el overview:** los datos son sintéticos, y el 2026-12-08 el equipo decidió esperar evidencia real antes de mover estas creencias.
+Fuente: `2026-12-09-1934-colaboracion-en-vivo-externa-entrevistas-reales.md`.
 
-**Siguiente paso:** `/design-interview` con los "por qué" de la sección 5, entrevistando primero a quienes contradicen las creencias (cuando sean personas reales).
+- **Coinciden:** salir a otras herramientas es sobre todo costumbre o imposición del otro lado; el problema se concentra en reuniones con externos.
+- **Difieren:** las entrevistas ubican la causa principal de no participar en el contexto físico (celular, salas); la encuesta, en el acceso de invitados. Se explica en parte por el diseño: la encuesta no ofrecía la opción de celular o sala (solo R033 la menciona en la abierta). **Hueco a cubrir en la próxima ola.**
+
+## 8. Contraste con las creencias del overview
+
+Numeración del overview vigente al 2026-12-10. Las anotaciones requieren aprobación del equipo.
+
+- **#10 [opportunity: colaboracion-en-vivo-externa] [value]:** se propone **weakened** — la magnitud se cumple solo con externos (12 de 14 con ≥3 min, ~6,3 min promedio) y por los artefactos de M365; en internas no aparece (1 de 17).
+- **#11 [product] [value]:** se propone **weakened**, no *contradicted*, por el tamaño y la autoselección de la muestra — en internas 7 de 8 salen por costumbre o material preexistente; con externos 5 de 9 salen por acceso o imposición del otro lado. Coincide con las entrevistas.
+- **#1 [opportunity: colaboracion-en-vivo-externa] [viability], #4 [opportunity: resultado-al-formato-oficial] [value] y #5 [opportunity: participacion-desde-celular-y-salas] [value]:** solo señales sueltas; no se anotan.
+- **#3, #6, #8, #9:** la encuesta no las aborda.
+
+**Siguiente paso:** `/design-interview` con los "por qué" de la sección 5 y el hueco de celular y salas, entrevistando primero a quienes contradicen las creencias.
